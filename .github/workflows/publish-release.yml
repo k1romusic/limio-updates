@@ -1,0 +1,29 @@
+name: Sync Latest OTA Release
+
+on:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create or Update Latest GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VER_NAME=$(python3 -c 'import json; print(json.load(open("version.json"))["versionName"])')
+          APK_FILE="LIMIO_v${VER_NAME}.apk"
+          if gh release view "v${VER_NAME}" >/dev/null 2>&1; then
+            gh release upload "v${VER_NAME}" "$APK_FILE" version.json remote_config.json --clobber
+            gh release edit "v${VER_NAME}" --latest
+          else
+            gh release create "v${VER_NAME}" "$APK_FILE" version.json remote_config.json \
+              --title "LIMIO v${VER_NAME}" \
+              --notes "Automatic OTA sync for LIMIO v${VER_NAME}" \
+              --latest
+          fi
