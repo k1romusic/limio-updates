@@ -1,0 +1,13 @@
+{
+  "versionCode": 39,
+  "versionName": "2.0.2",
+  "apkUrl": "https://raw.githubusercontent.com/k1romusic/limio-updates/main/LIMIO_v2.0.2.apk",
+  "sha256": "fb180f706eed903ef23f5ed384213281da3e930abbdee7a53d2b394ab7c48370",
+  "apkSizeBytes": 36133126,
+  "mandatory": false,
+  "changelog": [
+    "Устранены рывки вертикального скролла (честный непрерывный Google TV pivot 40% без обрыва пружины посреди кадра, мягкая пружина stiffness=220f)",
+    "Убраны 40+ snapshotFlow-наблюдателей на карточках (zero-coroutine Modifier.Node GPU-фокус без обводок на неактивных карточках)",
+    "Постеры w342 с мгновенным RAM-путём, чистый solid-фон вместо полноэкранного градиента и спрайтовые снежинки/листья с мгновенной паузой на 0-м кадре нажатия пульта"
+  ]
+}
