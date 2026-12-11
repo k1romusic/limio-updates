@@ -1,0 +1,13 @@
+{
+  "versionCode": 46,
+  "versionName": "2.0.9-lite",
+  "apkUrl": "https://raw.githubusercontent.com/k1romusic/limio-updates/main/LIMIO_Lite_v2.0.9.apk",
+  "sha256": "ddf59b69b1f62d0a97e9eb77fc134425006a5a7bd0495e6278caa243239f53e5",
+  "apkSizeBytes": 36198706,
+  "mandatory": false,
+  "changelog": [
+    "Резкие постеры w500 (500x750) и фоны w1280 без двойного сжатия в обычной версии LIMIO",
+    "32-битный цвет ARGB_8888 и GPU-мипмапы FilterQuality.Medium для 4K-телевизоров при сохранении 60/120 FPS",
+    "Защита RAM-кэша от перезаписи полноразмерных фонов миниатюрами (Lite остаётся сверхлёгкой для 2 ГБ приставок)"
+  ]
+}
