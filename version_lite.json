@@ -1,0 +1,13 @@
+{
+  "versionCode": 49,
+  "versionName": "2.0.12-lite",
+  "apkUrl": "https://raw.githubusercontent.com/k1romusic/limio-updates/main/LIMIO_Lite_v2.0.12.apk",
+  "sha256": "4dc491765c8eb5b0ed9efde462770403053603d987960b462dce18dd44cd07ae",
+  "apkSizeBytes": 36248790,
+  "mandatory": false,
+  "changelog": [
+    "Большой аудит стабильности, скорости потоков и управления с ТВ-пульта",
+    "Полная изоляция спецвыпусков (Сезон 0 / OVA) и защита сериалов от повтора старых серий",
+    "Улучшена работа встроенного торрент-движка, Live TV зеркал, кнопки Назад и приватности логов"
+  ]
+}
