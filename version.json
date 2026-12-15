@@ -1,0 +1,13 @@
+{
+  "versionCode": 51,
+  "versionName": "2.0.14",
+  "apkUrl": "https://raw.githubusercontent.com/k1romusic/limio-updates/main/LIMIO_v2.0.14.apk",
+  "sha256": "6185de7d86eeac565bad868d60dbc342af3d14145046bd559c3bdde5ee30df80",
+  "apkSizeBytes": 36265158,
+  "mandatory": false,
+  "changelog": [
+    "Исправлена пропажа рамки фокуса на постерах каталога в LIMIO Lite",
+    "добавлен контрастный внутренний контур рамки на светлых постерах",
+    "оптимизирована загрузка фонов (w780) в Lite-версии"
+  ]
+}
