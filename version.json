@@ -1,0 +1,13 @@
+{
+  "versionCode": 52,
+  "versionName": "2.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/k1romusic/limio-updates/main/LIMIO_v2.1.0.apk",
+  "sha256": "3c148153e614f6db23f8f0fea34e138d3b22db5dac0c0d44fc5ed559b6880dca",
+  "apkSizeBytes": 36314306,
+  "mandatory": false,
+  "changelog": [
+    "Новая витрина в стиле Zona: свежие премьеры текущего месяца и российских онлайн-кинотеатров наверху + отдельная полка «Новые серии сейчас»",
+    "Исправлен поиск торрентов для сериалов со знаками препинания («Айда!», «ФГУП «ЛУЧ»», «Ёлки»), добавлен быстрый Rutor (6tor.org), HTTP-фолбэк и DoH для индексаторов",
+    "Ускорен UDP-скрапинг сидов без зависаний, добавлена мобильная версия LIMIO Mobile"
+  ]
+}
