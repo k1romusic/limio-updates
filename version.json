@@ -1,0 +1,13 @@
+{
+  "versionCode": 53,
+  "versionName": "2.1.1",
+  "apkUrl": "https://raw.githubusercontent.com/k1romusic/limio-updates/main/LIMIO_v2.1.1.apk",
+  "sha256": "bfd3edf6674dfc09f9918e3c1c0a6214e2f81d98aa3938ebb68331dc6bb600e1",
+  "apkSizeBytes": 36314306,
+  "mandatory": false,
+  "changelog": [
+    "Собственные быстрые HTTPS-прокси торрентов на сервере LIMIO (работают без VPN на всех провайдерах РФ — «Айда!», «ФГУП ЛУЧ» и др. находятся мгновенно)",
+    "Новая витрина в стиле Zona: свежие премьеры текущего месяца и российских онлайн-кинотеатров наверху + отдельная полка «Новые серии сейчас»",
+    "Защита от DNS-подмены и зависаний скрапера, мобильная версия LIMIO Mobile"
+  ]
+}
