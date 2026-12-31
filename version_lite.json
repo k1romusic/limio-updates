@@ -1,0 +1,13 @@
+{
+  "versionCode": 54,
+  "versionName": "2.1.2-lite",
+  "apkUrl": "https://raw.githubusercontent.com/k1romusic/limio-updates/main/LIMIO_Lite_v2.1.2.apk",
+  "sha256": "363171d092ff07a4bb79b934156a1b12642c770331b6915ee1dee9b332892f2b",
+  "apkSizeBytes": 36314322,
+  "mandatory": false,
+  "changelog": [
+    "Собственный сервер онлайн-балансеров без рекламы и заглушек (VeoVeo, HDVB, VK Видео, Filmix)",
+    "Быстрый поиск торрентов и новый движок стриминга со скользящим окном без переполнения кэша",
+    "OkHttp SmartDNS в плеере и фикс 1080p на смартфонах LIMIO Mobile"
+  ]
+}
