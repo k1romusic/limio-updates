@@ -1,0 +1,13 @@
+{
+  "versionCode": 55,
+  "versionName": "2.1.3-lite",
+  "apkUrl": "https://raw.githubusercontent.com/k1romusic/limio-updates/main/LIMIO_Lite_v2.1.3.apk",
+  "sha256": "372d73e074c5b466e693489c268acbc0e2481a0104509283c980ed3d272fad8b",
+  "apkSizeBytes": 36347090,
+  "mandatory": false,
+  "changelog": [
+    "Полностью автономные прямые онлайн-балансеры без VPS (HDVB 1080p, VK Видео 4K/1080p, Filmix 720p, Kinoteatr.kg, AniLiberty)",
+    "Ноль рекламы Lift и заглушек bwa.ad + защита сериалов и спецвыпусков",
+    "Быстрые торренты со скользящим окном кэша и фикс 1080p в Mobile"
+  ]
+}
